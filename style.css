@@ -1,0 +1,173 @@
+* { box-sizing: border-box; }
+
+/* BODY */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fff7fb;
+  overflow: hidden;
+  text-align: center;
+}
+
+/* BACKGROUND */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("bg.jpg") center/cover no-repeat;
+  opacity: 0.12;
+  filter: blur(2px);
+  z-index: 0;
+}
+
+/* CONTAINER */
+.container {
+  position: relative;
+  z-index: 2;
+  padding: 40px 18px;
+}
+
+/* SLIDES */
+.slide {
+  display: none;
+  animation: fade .8s ease;
+}
+.slide.active {
+  display: block;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: scale(.96); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* TEXT */
+h1, h2 {
+  color: #ff4d6d;
+  text-shadow: 0 0 6px rgba(0,0,0,.12);
+}
+
+p {
+  font-size: 22px;
+  color: #2a2a2a;
+  line-height: 1.7;
+  text-shadow: 0 0 4px rgba(0,0,0,.08);
+}
+
+.emotional { font-size: 23px; }
+
+.message {
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.msg-one { color: #5f3b73; }
+.msg-two { color: #2f6f73; }
+
+.final-title { font-size: 42px; }
+
+.final-text {
+  font-size: 22px;
+  color: #1f1f1f;
+}
+
+/* PHOTOS */
+.big-photo {
+  width: 75%;
+  max-width: 480px;
+  max-height: 55vh;
+  border-radius: 22px;
+}
+
+@media (max-width: 600px) {
+  .big-photo { width: 92%; }
+  p { font-size: 23px; }
+  .message { font-size: 24px; }
+}
+
+/* PHOTO GLOW */
+.photo-glow {
+  display: inline-block;
+  padding: 14px;
+  border-radius: 28px;
+  background: radial-gradient(
+    circle,
+    rgba(255,77,109,0.3),
+    rgba(255,77,109,0.12),
+    transparent 70%
+  );
+}
+
+/* ARROW */
+.arrow-btn {
+  margin: 28px auto 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #ff4d6d;
+  color: #fff;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  animation: slowGlow 2.5s ease-in-out infinite;
+}
+
+.arrow-btn.pop {
+  animation: slowGlow 2.5s ease-in-out infinite, pop .25s ease;
+}
+
+@keyframes pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.25); }
+  100% { transform: scale(1); }
+}
+
+@keyframes slowGlow {
+  0% { box-shadow: 0 0 0 rgba(255,77,109,.35); }
+  50% { box-shadow: 0 0 20px rgba(255,77,109,.6); }
+  100% { box-shadow: 0 0 0 rgba(255,77,109,.35); }
+}
+
+/* 🎈 BALLOONS */
+#balloons {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.balloon {
+  position: fixed;
+  width: 34px;
+  height: 46px;
+  border-radius: 50% 50% 45% 45%;
+  background: currentColor;
+  animation: floatUp linear infinite;
+}
+
+.balloon::after {
+  content: "";
+  position: absolute;
+  bottom: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 18px;
+  background: rgba(0,0,0,.25);
+}
+
+@keyframes floatUp {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-120vh); }
+}
+
+/* EFFECT LAYERS */
+#confetti,
+#fireworks {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happiest Birthday Shipra 🎉</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" src="music.mp3" loop></audio>
+
+<canvas id="confetti"></canvas>
+<canvas id="fireworks"></canvas>
+<div id="balloons"></div>
+
+<div class="container">
+
+  <div class="slide active">
+    <h1>Happy Birthday Shipra 🎂</h1>
+    <p class="emotional">
+      Some people don’t need to be close<br>
+      to make you feel supported.<br><br>
+      Today is a reminder of that.
+    </p>
+    <div class="arrow-btn" onclick="tapEffect(this); nextSlide()">➜</div>
+  </div>
+
+  <div class="slide">
+    <h2>🎵 Let the celebration begin</h2>
+    <p>
+      This is your day.<br>
+      Take a moment, smile,<br>
+      and enjoy what’s ahead ✨
+    </p>
+    <div class="arrow-btn" onclick="startMusic(); tapEffect(this); nextSlide()">➜</div>
+  </div>
+
+  <div class="slide">
+    <div class="photo-glow">
+      <img src="photo1.jpg" class="big-photo">
+    </div>
+    <p class="message">
+      Your presence brings calm,<br>
+      and makes moments feel lighter.
+    </p>
+    <div class="arrow-btn" onclick="photoBlast(); tapEffect(this); nextSlide()">➜</div>
+  </div>
+
+  <div class="slide">
+    <div class="photo-glow">
+      <img src="photo2.jpg" class="big-photo">
+    </div>
+    <p class="message">
+      You carry strength quietly,<br>
+      and that’s something rare.
+    </p>
+    <div class="arrow-btn" onclick="photoBlast(); tapEffect(this); nextSlide()">➜</div>
+  </div>
+
+  <div class="slide">
+    <div class="photo-glow">
+      <img src="photo3.jpg" class="big-photo">
+    </div>
+    <p class="message">
+      Wishing you happiness,<br>
+      and good days ahead.
+    </p>
+    <div class="arrow-btn" onclick="photoBlast(); tapEffect(this); nextSlide()">➜</div>
+  </div>
+
+  <div class="slide">
+    <h2>💛 Just a Thought</h2>
+    <p class="message msg-one">
+      Some people make things easier,<br>
+      just by being around.
+    </p>
+    <div class="arrow-btn" onclick="tapEffect(this); nextSlide()">➜</div>
+  </div>
+
+  <div class="slide">
+    <h2>🌼 Always Remember</h2>
+    <p class="message msg-two">
+      You deserve good things<br>
+      and peaceful days ahead.
+    </p>
+    <div class="arrow-btn" onclick="tapEffect(this); nextSlide()">➜</div>
+  </div>
+
+  <div class="slide">
+    <h1 class="final-title">Happiest Birthday Shipra 🎉</h1>
+    <p class="final-text">
+      Stay Happy. Keep Smilling 💛<br><br>
+      — Devansh
+    </p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
